@@ -18,7 +18,7 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
 
-        val name = "Android"
+        val name = "Android" //演習01
         // 名前・メール・年齢を入力するフォームを作成して、送信ボタンを配置する。
 // 入力値は ViewModel の StateFlow で管理する。
         setContent {
